@@ -13,8 +13,7 @@ app.get('/', (req, res) => {
 });
 
 // Start server
-app.listen(PORT, () => {
-  console.log(`Server is running on http://localhost:${PORT}`);
-  console.log(`Press Ctrl+C to stop the server`);
+app.listen(3000, "0.0.0.0", () => {
+  console.log("Server is running on http://0.0.0.0:3000");
 });
 
